@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow">
+    <title>Phil’s Bar and Grille | Saugatuck, Michigan</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="menu.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#menu">Skip to menu</a>
+    <div id="progress"></div>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </symbol>
+        <symbol id="clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 5v7l5 3" />
+        </symbol>
+        <symbol id="phone" viewBox="0 0 24 24">
+          <path
+            d="M3 3L8 2L11 8L8 11Q10 15 14 16L17 13L22 16L21 21Q15 24 7 16Q0 8 3 3Z"
+          />
+        </symbol>
+        <symbol id="fish" viewBox="0 0 200 100">
+          <path
+            d="M3 48Q27 28 61 25L88 6L115 11L105 26Q130 30 151 42L173 36L196 19L186 50L196 82L153 59Q124 73 109 73L115 87L87 76L74 91L60 76Q22 71 8 56L26 52Z"
+            fill="currentColor"
+          />
+          <g stroke="var(--paper)" stroke-width="3">
+            <path
+              d="M38 37Q55 46 37 64M50 40Q66 50 49 65M57 53Q100 55 149 50M63 60Q87 72 138 56M61 45Q83 30 119 43M159 49L183 35M159 52L183 66"
+            />
+            <circle cx="28" cy="43" r="3" />
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="#top"
+          ><svg><use href="#fish" /></svg>Phil’s</a
+        >
+        <button id="toggle" aria-expanded="false" aria-controls="nav">
+          Menu ☰
+        </button>
+        <nav id="nav">
+          <a href="#menu">Menu</a><a href="#about">About Phil’s</a
+          ><a href="#visit">Hours & location</a><a href="#gifts">Gift cards</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <a class="call" href="tel:+12698571555"
+          ><svg><use href="#phone" /></svg>(269) 857-1555</a
+        >
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="intro">
+            <div class="place">Saugatuck, Michigan</div>
+            <h1>Phil’s Bar<br />and Grille</h1>
+            <p>
+              Broasted chicken, lake perch and Michigan craft beer on Butler
+              Street. Join us for dinner every night and lunch Friday through
+              Sunday.
+            </p>
+            <div class="actions">
+              <a class="btn primary" href="#menu">Explore the menu</a
+              ><a class="btn" href="#visit"
+                ><svg><use href="#pin" /></svg>Plan your visit</a
+              >
+            </div>
+          </div>
+          <div class="scene">
+            <img src="assets/shore.svg" alt="" /><img
+              id="sign"
+              src="assets/sign.svg"
+              alt="Phil’s marquee overlooking sailboats — dinner nightly, lunch Friday through Sunday"
+            />
+          </div>
+        </div>
+      </section>
+      <div class="band">
+        <div class="wrap">
+          <div>
+            <svg><use href="#pin" /></svg>
+            <div><strong>215 Butler Street</strong>Saugatuck, MI 49453</div>
+          </div>
+          <div>
+            <svg><use href="#clock" /></svg>
+            <div>
+              <strong>Dinner seven days a week</strong>Lunch Friday through
+              Sunday
+            </div>
+          </div>
+          <div>
+            <svg viewBox="0 0 24 24">
+              <path d="M1 19H23M3 16a9 9 0 0 1 18 0ZM12 7V4M10 4H14" />
+            </svg>
+            <div>
+              <strong>First come, first served</strong>No reservations or
+              call-ahead seating
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="wrap block" id="menu">
+        <div class="row">
+          <h2>Our menu</h2>
+          <label
+            >Search all categories<input
+              type="search"
+              id="search"
+              placeholder="Try perch or martini"
+          /></label>
+        </div>
+        <div id="filters" role="group" aria-label="Menu categories"></div>
+        <div id="status" role="status"></div>
+        <div id="results"></div>
+        <noscript>Please enable JavaScript to browse the menu.</noscript>
+      </section>
+      <section id="about">
+        <div class="wrap block">
+          <h2>
+            Why Saugatuck gathers<br />
+            at 215 Butler
+          </h2>
+          <div class="story">
+            <div class="stage" aria-hidden="true"></div>
+            <div class="stories">
+              <article>
+                <svg viewBox="0 0 200 100"><use href="#fish" /></svg>
+                <h3>Chicken or perch?</h3>
+                <p>
+                  Pick a two-piece broasted chicken dinner with potato wedges
+                  and coleslaw, or try the lake perch, dusted with dill flour
+                  and served with homemade tartar sauce.
+                </p>
+              </article>
+              <article>
+                <svg viewBox="0 0 200 100">
+                  <path
+                    d="M39 41C40 -7 160 -7 161 41ZM36 51q8 -7 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0M45 60H155a6 6 0 0 1 0 12H45a6 6 0 0 1 0 -12ZM40 79H160Q160 94 145 94H55Q40 94 40 79ZM68 26l4 -3m16 -6 4 3m11 8 5 -4m14 -3 4 3m10 7 4 2"
+                  />
+                </svg>
+                <h3>Beef from Zeeland</h3>
+                <p>
+                  Moraine Park Farms supplies the Michigan Craft Beef for our
+                  burgers. Order yours on toasted ciabatta or go blackened with
+                  Cajun seasoning, bacon and gorgonzola.
+                </p>
+              </article>
+              <article>
+                <svg viewBox="0 0 200 100">
+                  <path
+                    d="M50 12H150L100 56ZM100 56V87L74 93H126L100 87M66 26H134M118 3L88 39"
+                  />
+                  <ellipse cx="97" cy="30" rx="8" ry="6" />
+                </svg>
+                <h3>Michigan at the bar</h3>
+                <p>
+                  Try Bell’s Two Hearted Ale on tap, a glass of Wyncroft Marland
+                  Riesling or Mawby Sex Sparkling Rosé. For cocktails, look for
+                  the 215 Spritz and Phil’s French 75.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block split" id="visit">
+        <div>
+          <h2>Plan your visit</h2>
+          <p>215 Butler Street<br />Saugatuck, MI 49453</p>
+          <a
+            class="btn"
+            href="https://www.google.com/maps/search/?api=1&amp;query=215+Butler+Street+Saugatuck+MI+49453"
+            >Get directions</a
+          >
+        </div>
+        <div>
+          <h3>Opening hours</h3>
+          <dl>
+            <dt>Monday – Thursday</dt>
+            <dd>4:00 PM – 9:00 PM</dd>
+            <dt>Friday & Saturday</dt>
+            <dd>11:30 AM – 10:00 PM</dd>
+            <dt>Sunday</dt>
+            <dd>11:30 AM – 9:00 PM</dd>
+          </dl>
+          <p>
+            Seating is first come, first served. We do not accept reservations
+            or call-ahead seating. We’re not affiliated with any delivery
+            service.
+          </p>
+          <p>We accept Visa, Mastercard, American Express and Discover.</p>
+        </div>
+      </section>
+      <section class="wrap block split" id="gifts">
+        <div>
+          <h2>Gift cards</h2>
+          <p>Gift card notifications come from Toast, not Phil's.</p>
+          <a
+            class="btn primary"
+            href="https://order.toasttab.com/egiftcards/phils-bar-and-grille-215-butler-st-cxzpm"
+            >Buy a gift card</a
+          >
+        </div>
+        <div>
+          <h3>Marquee moments</h3>
+          <p>
+            If you have questions or would like something on our marquee, please
+            send us an email.
+          </p>
+          <a
+            class="btn"
+            href="mailto:InfoatPhils@gmail.com?subject=Marquee%20Request"
+            >Email a marquee request</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap block split">
+        <div>
+          <h2>Contact Phil’s</h2>
+          <a href="tel:+12698571555">(269) 857-1555</a><br /><a
+            id="email"
+            href="mailto:InfoatPhils@gmail.com"
+            >InfoatPhils@gmail.com</a
+          >
+          <button id="copy">Copy email</button
+          ><span role="status" id="message"></span>
+        </div>
+        <div>
+          <strong>Mailing address</strong>
+          <p>P.O. Box 873, Saugatuck, MI 49453</p>
+          <a
+            href="https://www.facebook.com/pages/Phils-Bar-and-Grille/159783300750558?fref=ts"
+            >Follow Phil’s on Facebook</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
