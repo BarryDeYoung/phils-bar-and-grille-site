@@ -1,7 +1,12 @@
 const get = (id) => document.getElementById(id);
+const header = get("site-header");
+const hero = document.querySelector(".hero");
+const heroPhoto = document.querySelector(".hero-photo");
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 function setNav(open) {
   get("toggle").setAttribute("aria-expanded", open);
   get("nav").classList.toggle("open", open);
+  header.classList.toggle("nav-open", open);
 }
 get("toggle").onclick = () => setNav(!get("nav").classList.contains("open"));
 get("nav").onclick = () => setNav(false);
@@ -32,9 +37,20 @@ let current;
 function update() {
   const length = document.documentElement.scrollHeight - innerHeight;
   get("progress").style.width = Math.min(100, (100 * scrollY) / length) + "%";
-  const depth = Math.min(scrollY / innerHeight, 1);
-  get("sign").style.transform =
-    "translateY(" + depth * 4 + "%) rotate(" + depth * 1.6 + "deg)";
+  const pastHero = scrollY > Math.max(24, hero.offsetHeight - header.offsetHeight - 12);
+  header.classList.toggle("is-solid", pastHero);
+  if (
+    heroPhoto &&
+    !reduceMotion.matches &&
+    innerWidth >= 1100 &&
+    matchMedia("(pointer:fine)").matches
+  ) {
+    const depth = Math.min(scrollY / innerHeight, 1);
+    heroPhoto.style.transform =
+      "translate3d(0," + depth * 8 + "%,0) scale(1.08)";
+  } else if (heroPhoto) {
+    heroPhoto.style.transform = "";
+  }
   if (stage.offsetWidth) {
     const next =
       articles.find(

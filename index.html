@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow">
     <title>Phil’s Bar and Grille | Saugatuck, Michigan</title>
+    <link rel="preload" as="image" href="assets/hero-bar.webp" type="image/webp" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="menu.js"></script>
     <script defer src="site.js"></script>
@@ -41,7 +42,7 @@
         </symbol>
       </defs>
     </svg>
-    <header>
+    <header id="site-header">
       <div class="wrap row">
         <a class="brand" href="#top"
           ><svg><use href="#fish" /></svg>Phil’s</a
@@ -61,28 +62,37 @@
     </header>
     <main>
       <section class="hero">
-        <div class="wrap">
-          <div class="intro">
-            <div class="place">Saugatuck, Michigan</div>
-            <h1>Phil’s Bar<br />and Grille</h1>
-            <p>
-              Broasted chicken, lake perch and Michigan craft beer on Butler
-              Street. Join us for dinner every night and lunch Friday through
-              Sunday.
-            </p>
-            <div class="actions">
-              <a class="btn primary" href="#menu">Explore the menu</a
-              ><a class="btn" href="#visit"
-                ><svg><use href="#pin" /></svg>Plan your visit</a
-              >
-            </div>
-          </div>
-          <div class="scene">
-            <img src="assets/shore.svg" alt="" /><img
-              id="sign"
-              src="assets/sign.svg"
-              alt="Phil’s marquee overlooking sailboats — dinner nightly, lunch Friday through Sunday"
+        <div class="hero-media">
+          <picture>
+            <source srcset="assets/hero-bar.webp" type="image/webp" />
+            <img
+              class="hero-photo"
+              src="assets/hero-bar.jpg"
+              alt="A burger, fries, and a pint of beer on a dark wood bar under warm hanging lights"
+              width="1280"
+              height="720"
+              fetchpriority="high"
             />
+          </picture>
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="wrap hero-copy">
+          <p class="place">Saugatuck, Michigan</p>
+          <h1>Phil’s Bar<br />and Grille</h1>
+          <p class="lede">
+            Broasted chicken, lake perch and Michigan craft beer on Butler
+            Street. Join us for dinner every night and lunch Friday through
+            Sunday.
+          </p>
+          <p class="hero-note">
+            215 Butler Street · Dinner seven days a week · Lunch Friday through
+            Sunday
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#menu">Explore the menu</a
+            ><a class="btn" href="#visit"
+              ><svg><use href="#pin" /></svg>Plan your visit</a
+            >
           </div>
         </div>
       </section>
